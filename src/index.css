@@ -1,0 +1,15 @@
+@import './styles/global.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Animation for loading spinner */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Ensure full height */
+html, body, #root {
+  height: 100%;
+}
